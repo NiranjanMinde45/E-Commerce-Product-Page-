@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium E-Commerce Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- THEME TOGGLE -->
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<div class="container">
+
+    <!-- PRODUCT CARD -->
+    <div class="product-card">
+
+        <!-- IMAGE SECTION -->
+        <div class="product-image">
+            <img id="mainImage" src="img1.jpg" alt="Wireless Earbuds">
+
+            <div class="thumbnails">
+                <img src="img1.jpg" onclick="changeImage(this.src)">
+                <img src="img2.jpg" onclick="changeImage(this.src)">
+                <img src="img3.jpg" onclick="changeImage(this.src)">
+                <img src="img4.jpg" onclick="changeImage(this.src)">
+                <img src="img5.jpg" onclick="changeImage(this.src)">
+            </div>
+        </div>
+
+        <!-- DETAILS SECTION -->
+        <div class="product-details">
+
+            <span class="badge">Best Seller</span>
+
+            <h1 class="product-title">Wireless Noise Cancelling Earbuds</h1>
+            <p class="brand">by <strong>SoundMax</strong></p>
+
+            <div class="rating">
+                ⭐⭐⭐⭐☆ <span>(4.5 / 5)</span>
+            </div>
+
+            <p class="price">
+                ₹ <span id="price">2999</span>
+                <span class="old-price">₹3999</span>
+            </p>
+
+            <p class="description">
+                Enjoy immersive sound, deep bass, crystal-clear calls,
+                and a comfortable in-ear fit with advanced noise cancellation.
+            </p>
+
+            <ul class="features">
+                <li>✔ Active Noise Cancellation</li>
+                <li>✔ 44 Hours Total Battery</li>
+                <li>✔ IP55 Water Resistant</li>
+                <li>✔ Bluetooth 5.3</li>
+            </ul>
+
+            <!-- DELIVERY -->
+            <p class="delivery" id="deliveryText">🚚 Delivery by <strong>Loading…</strong></p>
+
+            <!-- QUANTITY -->
+            <div class="quantity-box">
+                <label>Quantity:</label>
+
+                <div class="qty-controls">
+                    <button onclick="decreaseQty()">−</button>
+                    <input type="text" id="quantity" value="1" readonly>
+                    <button onclick="increaseQty()">+</button>
+                </div>
+
+                <p class="stock" id="stockText">Only 10 items left!</p>
+            </div>
+
+            <p class="total">
+                Total: ₹ <span id="total">2999</span>
+            </p>
+
+            <button class="cart-btn" onclick="addToCart()">Add to Cart</button>
+            <p id="message"></p>
+
+            <div class="trust">
+                ✔ Secure Payment &nbsp; ✔ Free Delivery &nbsp; ✔ 7-Day Return
+            </div>
+
+        </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="reviews-section">
+        <h2>Customer Reviews</h2>
+
+        <div class="review">
+            <strong>Rahul Sharma</strong>
+            <span class="stars">⭐⭐⭐⭐⭐</span>
+            <p>Sound quality is amazing and battery lasts long.</p>
+        </div>
+
+        <div class="review">
+            <strong>Anjali Patil</strong>
+            <span class="stars">⭐⭐⭐⭐</span>
+            <p>Very comfortable and perfect for daily use.</p>
+        </div>
+
+        <div class="review">
+            <strong>Vikram Desai</strong>
+            <span class="stars">⭐⭐⭐⭐⭐</span>
+            <p>Fast charging and stable Bluetooth connection.</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
